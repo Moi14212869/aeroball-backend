@@ -1,0 +1,19 @@
+{
+  "name": "aeroball-ligue-aeromax",
+  "version": "1.0.0",
+  "description": "Serveur pour la Ligue AéroMax (Aéroball) avec scores aléatoires",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "TonNom",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "node-cron": "^3.0.2"
+  },
+  "engines": {
+    "node": "20.x"
+  }
+}
